@@ -1,6 +1,6 @@
 # River Flow Lite
 
-[Русский](README.ru.md) · [Download ZIP](https://github.com/RiverProductionHQ/river-flow-lite/archive/refs/heads/main.zip)
+[**Open Flow Lite in your browser →**](https://riverproductionhq.github.io/river-flow-lite/) · [Русский](README.ru.md) · [Download ZIP](https://github.com/RiverProductionHQ/river-flow-lite/archive/refs/heads/main.zip)
 
 Turn a line of text into a short animated ad or a cartoon loop. Open `index.html` in desktop Chrome or Edge. It works offline after you unzip the project.
 

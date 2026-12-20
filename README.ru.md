@@ -1,6 +1,6 @@
 # River Flow Lite
 
-[English](README.md) · [Скачать ZIP](https://github.com/RiverProductionHQ/river-flow-lite/archive/refs/heads/main.zip)
+[**Открыть редактор в браузере →**](https://riverproductionhq.github.io/river-flow-lite/) · [English](README.md) · [Скачать ZIP](https://github.com/RiverProductionHQ/river-flow-lite/archive/refs/heads/main.zip)
 
 Сделай короткую рекламу с названием продукта или мультяшную заставку. Распакуй ZIP и открой `index.html` в Chrome или Edge на компьютере. Интернет после скачивания не нужен.
 
