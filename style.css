@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #111113;
+  color: #faf8f3;
+  font:
+    16px Arial,
+    sans-serif;
+}
+header,
+main,
+.row,
+.transport {
+  display: flex;
+  align-items: center;
+}
+header {
+  width: min(1180px, 94%);
+  margin: auto;
+  height: 76px;
+  border-bottom: 1px solid #323235;
+  gap: 22px;
+}
+h1,
+h2 {
+  letter-spacing: -0.05em;
+  margin: 0;
+}
+h1 {
+  font-size: 26px;
+}
+em {
+  font-size: 0.59em;
+  letter-spacing: 0;
+  color: #ff6e76;
+}
+a {
+  margin-left: auto;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+main {
+  margin: 26px auto;
+  width: min(1140px, 94%);
+  gap: clamp(24px, 5vw, 76px);
+}
+.stage {
+  flex: 1;
+  min-width: 0;
+  background: radial-gradient(#303034, #1c1c20);
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  height: clamp(610px, 82vh, 960px);
+  grid-template-rows: 1fr 54px;
+  padding: 24px 24px 0;
+}
+canvas {
+  max-height: calc(clamp(610px, 82vh, 960px) - 78px);
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  box-shadow: 0 10px 24px #0004;
+}
+.transport {
+  width: 100%;
+  gap: 16px;
+}
+.transport input {
+  flex: 1;
+  min-width: 0;
+  accent-color: #ff3856;
+  padding: 0;
+}
+output {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.panel {
+  width: clamp(300px, 32vw, 378px);
+}
+h2 {
+  font-size: 38px;
+  margin-bottom: 28px;
+}
+label {
+  display: block;
+  margin: 18px 0 7px;
+  font-size: 14px;
+  color: #c6c6c6;
+}
+input,
+select,
+button {
+  border: 1px solid #414145;
+  background: #222227;
+  color: inherit;
+  padding: 12px;
+  border-radius: 9px;
+  font: inherit;
+  width: 100%;
+  height: 46px;
+}
+input[type="color"] {
+  padding: 4px;
+}
+.row {
+  gap: 12px;
+}
+.row div {
+  flex: 1;
+  min-width: 0;
+}
+button,
+select,
+input[type="color"],
+input[type="range"] {
+  cursor: pointer;
+}
+button {
+  font-weight: bold;
+}
+#play,
+#lang {
+  height: 35px;
+  width: 44px;
+  padding: 0;
+  font-size: 14px;
+}
+#export {
+  background: #e0163a;
+  border: 0;
+  margin: 28px 0 10px;
+  height: 53px;
+}
+#still {
+  background: none;
+  font-size: 14px;
+}
+button:hover {
+  filter: brightness(1.25);
+}
+:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+#status {
+  min-height: 36px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #bbb;
+}
+@media (max-width: 760px) {
+  header {
+    height: 60px;
+    gap: 14px;
+  }
+  main {
+    display: block;
+    max-width: 500px;
+    margin: 12px auto;
+  }
+  .stage {
+    height: 52vh;
+    padding: 10px 12px 0;
+  }
+  canvas {
+    max-height: calc(52vh - 64px);
+  }
+  .panel {
+    width: 100%;
+    padding: 22px 4px;
+  }
+  h2 {
+    font-size: 26px;
+    margin: 0;
+  }
+  label {
+    margin-top: 12px;
+  }
+  .row {
+    gap: 6px;
+  }
+  select {
+    padding: 8px;
+  }
+}
